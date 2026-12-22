@@ -1,5 +1,7 @@
 # Script Dumping Ground
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A collection of PowerShell, Python, and Bash scripts for IT administration, automation, and monitoring.
 
 ## 📁 Repository Structure
